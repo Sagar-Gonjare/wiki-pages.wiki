@@ -3,7 +3,7 @@ Installation Steps:
 Downloading Necessary Files:
 
 Download VirtualBox and the Arsenalinex 2023 ISO.
-Place the downloaded files on the desktop for easy access.
+Place the downloaded files on your desktop for easy access.
 Installing VirtualBox:
 
 Double-click on the VirtualBox installer and follow the on-screen instructions.
@@ -19,7 +19,7 @@ Configuring Virtual Machine:
 Select the created virtual machine and click on "Settings".
 Set shared clipboard as bi-directional.
 Increase video memory to the maximum and enable 3D acceleration.
-Attach Arsenalinex ISO to the virtual machine.
+Attach the Arsenalinex ISO to the virtual machine.
 Starting Virtual Machine:
 
 Click "Start" to launch the virtual machine.
@@ -33,14 +33,14 @@ Launch the Arsenalinex installer script with arch install.
 Navigate through installation options as guided.
 Post-Installation Configuration:
 
-Customize the installed system as per preference.
+Customize the installed system as per your preference.
 Install necessary tools and applications.
 Install VirtualBox Guest Additions for additional features like 3D acceleration and clipboard sharing.
 Finalizing Installation:
 
 Shutdown the virtual machine after completing customization.
-Remove Arsenalinex ISO from virtual machine settings.
+Remove the Arsenalinex ISO from virtual machine settings.
 Boot into the installed Arsenalinex system.
 Cleanup:
 
-If needed, uninstall Arsenalinex virtual machine from the VirtualBox main interface.
+If needed, uninstall the Arsenalinex virtual machine from the VirtualBox main interface.
